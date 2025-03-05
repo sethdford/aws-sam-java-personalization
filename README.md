@@ -156,3 +156,7 @@ To measure the effectiveness of personalization, this project includes a compreh
    - Hybrid Approach: Combined strategy weighing all factors
 
 These metrics align with industry research showing that effective personalization can improve financial outcomes by helping users make better decisions aligned with their goals.
+
+## Repository
+
+This project is available on GitHub at: https://github.com/sethdford/aws-sam-java-personalization

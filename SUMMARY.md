@@ -128,4 +128,8 @@ See RECOMMENDED-ENHANCEMENTS.md for a detailed roadmap and specific enhancement 
 
 ## Conclusion
 
-The enhanced Financial Services Personalization Platform now incorporates industry best practices and research insights, positioning it to deliver significant value through personalized financial advice. The platform is designed to evolve with user needs and market conditions, continuously improving its personalization effectiveness through the comprehensive metrics tracking system. 
+The enhanced Financial Services Personalization Platform now incorporates industry best practices and research insights, positioning it to deliver significant value through personalized financial advice. The platform is designed to evolve with user needs and market conditions, continuously improving its personalization effectiveness through the comprehensive metrics tracking system.
+
+## Repository
+
+This project is available on GitHub at: https://github.com/sethdford/aws-sam-java-personalization 
